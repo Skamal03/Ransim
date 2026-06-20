@@ -1,0 +1,450 @@
+Event[0]:
+  Log Name: System
+  Source: Microsoft-Windows-Eventlog
+  Date: 2026-05-06T22:56:42.1150000Z
+  Event ID: 104
+  Task: Log clear
+  Level: Information
+  Opcode: Info
+  Keyword: N/A
+  User: S-1-5-21-3528458319-428032218-56061548-500
+  User Name: N/A
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The System log file was cleared.
+
+Event[1]:
+  Log Name: System
+  Source: Microsoft-Windows-Eventlog
+  Date: 2026-05-06T22:56:42.1310000Z
+  Event ID: 104
+  Task: Log clear
+  Level: Information
+  Opcode: Info
+  Keyword: N/A
+  User: S-1-5-21-3528458319-428032218-56061548-500
+  User Name: N/A
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The Application log file was cleared.
+
+Event[2]:
+  Log Name: System
+  Source: Microsoft-Windows-Eventlog
+  Date: 2026-05-06T22:56:42.1310000Z
+  Event ID: 104
+  Task: Log clear
+  Level: Information
+  Opcode: Info
+  Keyword: N/A
+  User: S-1-5-21-3528458319-428032218-56061548-500
+  User Name: N/A
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The Setup log file was cleared.
+
+Event[3]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:44.2470000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-21-3528458319-428032218-56061548-500
+  User Name: N/A
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the Windows Search service was changed from auto start to disabled.
+
+Event[4]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:45.2750000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-21-3528458319-428032218-56061548-500
+  User Name: N/A
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the Windows Search service was changed from disabled to auto start.
+
+Event[5]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:55.1610000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the 3ware service was changed from demand start to boot start.
+
+Event[6]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:55.3800000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the ADP80XX service was changed from demand start to boot start.
+
+Event[7]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:55.5910000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the amdsata service was changed from demand start to boot start.
+
+Event[8]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:55.5910000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the amdxata service was changed from demand start to boot start.
+
+Event[9]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:55.6540000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the amdsbs service was changed from demand start to boot start.
+
+Event[10]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:55.7160000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the Adaptec SAS/SATA-II RAID Storport's Miniport Driver service was changed from demand start to boot start.
+
+Event[11]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:57.8810000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the cht4iscsi service was changed from demand start to boot start.
+
+Event[12]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:56:59.0260000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the Microsoft driver for storage devices supporting IEEE 1667 and TCG protocols service was changed from demand start to boot start.
+
+Event[13]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:00.3230000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the HpSAMD service was changed from demand start to boot start.
+
+Event[14]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:01.6670000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the Intel Chipset SATA RAID Controller service was changed from demand start to boot start.
+
+Event[15]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:01.7450000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the Intel RAID Controller Windows 7 service was changed from demand start to boot start.
+
+Event[16]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:02.5730000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the ItSas35i service was changed from demand start to boot start.
+
+Event[17]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:03.3700000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the LSI_SAS service was changed from demand start to boot start.
+
+Event[18]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:03.4330000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the LSI_SAS2i service was changed from demand start to boot start.
+
+Event[19]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:03.5730000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the LSI_SAS3i service was changed from demand start to boot start.
+
+Event[20]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:03.7610000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the LSI_SSS service was changed from demand start to boot start.
+
+Event[21]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:03.8230000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the msisadrv service was changed from demand start to boot start.
+
+Event[22]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:03.9640000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the isapnp service was changed from demand start to boot start.
+
+Event[23]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:06.6040000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the PCI Bus Driver service was changed from demand start to boot start.
+
+Event[24]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:09.4790000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the megasas service was changed from demand start to boot start.
+
+Event[25]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:09.5580000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the megasas2i service was changed from demand start to boot start.
+
+Event[26]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:09.6510000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the megasas35i service was changed from demand start to boot start.
+
+Event[27]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:09.8080000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the megasr service was changed from demand start to boot start.
+
+Event[28]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:13.8080000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the IDE Channel service was changed from demand start to boot start.
+
+Event[29]:
+  Log Name: System
+  Source: Service Control Manager
+  Date: 2026-05-06T22:57:13.8390000Z
+  Event ID: 7040
+  Task: N/A
+  Level: Information
+  Opcode: N/A
+  Keyword: Classic
+  User: S-1-5-18
+  User Name: NT AUTHORITY\SYSTEM
+  Computer: DESKTOP-0DMS57O
+  Description: 
+The start type of the pciide service was changed from demand start to boot start.
+

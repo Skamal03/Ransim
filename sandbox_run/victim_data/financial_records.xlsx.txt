@@ -1,0 +1,7 @@
+ID,Date,Department,Expense_Type,Amount_USD,Approved_By,Status
+1001,2026-05-01,R&D,Server Cluster Rental,4500.00,M. Sunnan,Approved
+1002,2026-05-03,Marketing,Ad Campaign Q2,12500.00,H. Ahmad,Approved
+1003,2026-05-12,HR,Platform Licensing,850.00,M. Sunnan,Pending
+1004,2026-05-15,Operations,Office Utilities,1200.00,H. Ahmad,Approved
+1005,2026-05-20,R&D,API Gateway Credits,3100.00,M. Sunnan,Approved
+=== TOTAL QUARTERLY LIQUIDITY OUTFLOW: $22,150.00 ===

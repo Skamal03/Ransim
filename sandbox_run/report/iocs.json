@@ -1,0 +1,14 @@
+{
+    "indicators_of_compromise": {
+        "dropped_files": [
+            "README_DECRYPT.txt"
+        ],
+        "mutated_extension": ".locked",
+        "registry_mod": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\SimRansomware",
+        "malicious_strings": [
+            "sim@forensics.lab",
+            "SIM-2026-XOR"
+        ],
+        "vss_destruction_cmd": "vssadmin delete shadows /all /quiet"
+    }
+}
